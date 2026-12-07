@@ -1,0 +1,7 @@
+_site/
+push.sh
+.DS_Store
+.claude
+
+# Keep the personal CV local only.
+/pdf/Yuanzhe_Hu_CV.pdf
