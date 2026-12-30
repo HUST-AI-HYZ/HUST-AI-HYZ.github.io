@@ -11,6 +11,8 @@ image: /images/blog/memory-at-work/cover.png
 permalink: /blog/memory-at-work/
 ---
 
+[Code](https://github.com/HUST-AI-HYZ/memory-for-skydive/tree/main/benchmark) · [Data and videos](https://huggingface.co/datasets/ai-hyz/mematwork) · Technical report coming soon
+
 Agents such as Skydive can operate a computer live. To pick up tomorrow where you left off, they need to remember what was on the screen today. Can the memory systems that already exist do that?
 
 We built a benchmark to find out: **Memory at Work**. We set up five workplaces, a museum, a school, a support desk, an animal clinic and a bookkeeper's desk, and recorded the screen while an agent worked there for a morning. Five memory systems see the same 8,701 screenshots and decide for themselves what to keep. The next day, another agent answers questions and finishes tasks with what they kept. What counts is what it leaves behind: files, mails and web records.
@@ -66,7 +68,7 @@ On average, none of the five writes as fast as new screenshots arrive. What the 
 
 We built these five workplaces ourselves, and each lasts one morning. Next we want longer stretches of time, more kinds of environments and the screens of real people, and agents that search their memory while they work.
 
-The [code](https://github.com/HUST-AI-HYZ/memory-for-skydive/tree/main/benchmark) is open, so you can test your own memory. The technical report and the data are coming soon.
+The [code](https://github.com/HUST-AI-HYZ/memory-for-skydive/tree/main/benchmark) and the [data](https://huggingface.co/datasets/ai-hyz/mematwork) are open, with videos of the five recordings, the memories of each system and all verdicts, so you can test your own memory. The technical report is coming soon.
 
 ## Citation
 

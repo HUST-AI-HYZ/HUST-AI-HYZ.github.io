@@ -11,6 +11,8 @@ image: /images/blog/memory-at-work/cover-zh.png
 permalink: /blog/memory-at-work/zh/
 ---
 
+[代码](https://github.com/HUST-AI-HYZ/memory-for-skydive/tree/main/benchmark) · [数据和视频](https://huggingface.co/datasets/ai-hyz/mematwork) · 技术报告即将发布
+
 Skydive 这类 agent 已经能实时操作电脑。可要让它明天接着帮你，它得记得今天屏幕上出现过什么。现有的记忆系统，做得到吗？
 
 为了回答这个问题，我们做了一个评测：**Memory at Work**。我们搭了五个工作场景：博物馆、学校、客服、宠物医院和记账，在每个场景里录下一个 agent 工作一上午的屏幕。五个记忆系统看同样的 8,701 张截图，自己决定记什么。第二天，另一个 agent 靠它们记下的东西回答问题、完成任务。做没做成，看的是它最后留下的文件、邮件和网页记录。
@@ -66,7 +68,7 @@ Skydive 这类 agent 已经能实时操作电脑。可要让它明天接着帮�
 
 现在的五个场景都是我们搭的，每个只有一个上午。下一步，我们想加入更长的时间、更多样的环境和真人的屏幕，也会测 agent 一边干活一边查记忆的情况。
 
-[代码](https://github.com/HUST-AI-HYZ/memory-for-skydive/tree/main/benchmark)已经开源，欢迎拿自己的记忆系统来测。技术报告和数据即将发布。
+[代码](https://github.com/HUST-AI-HYZ/memory-for-skydive/tree/main/benchmark)和[数据](https://huggingface.co/datasets/ai-hyz/mematwork)都已经公开，数据里有五段完整的录屏视频、各家写下的记忆和全部判分，欢迎拿自己的记忆系统来测。技术报告即将发布。
 
 ## 引用
 
