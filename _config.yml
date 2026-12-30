@@ -9,6 +9,8 @@
 title                    : "Yuanzhe Hu"
 description              : ""
 repository               : "HUST-AI-HYZ/HUST-AI-HYZ.github.io"
+url                      : "https://hust-ai-hyz.github.io"
+baseurl                  : ""
 
 # google analytics
 google_analytics_id      :  # get google_analytics_id from https://analytics.google.com/analytics/
@@ -148,6 +150,7 @@ plugins:
   - jekyll-redirect-from
 # mimic GitHub Pages with --safe
 whitelist:
+  - jekyll-redirect-from
   - jekyll-paginate
   - jekyll-sitemap
   - jekyll-gist

@@ -1,11 +1,31 @@
 ---
 layout: default
 ---
-
-<h1>{{ page.title }}</h1>
-
-<ul>
+<div class="research-blog" id="blog">
+  <a class="blog-feed" href="{{ '/feed.xml' | relative_url }}">RSS</a>
+  <h1>{{ page.title | escape }}</h1>
+  {% assign tags = "" | split: "" %}{% assign years = "" | split: "" %}
+  {% for post in site.posts %}{% assign y = post.date | date: "%Y" %}{% assign years = years | push: y %}{% for t in post.tags %}{% assign tags = tags | push: t %}{% endfor %}{% endfor %}
+  {% assign tags = tags | uniq | sort_natural %}{% assign years = years | uniq %}
+  <div class="blog-filters" hidden>
+    <div class="blog-filter" data-key="lang"><span class="blog-filter__name" data-en="Language" data-zh="语言">Language</span><button type="button" data-value="en">English</button><button type="button" data-value="zh">中文</button></div>
+    <div class="blog-filter" data-key="topic"><span class="blog-filter__name" data-en="Topic" data-zh="主题">Topic</span><button type="button" data-value="" data-en="All" data-zh="全部">All</button>{% for t in tags %}<button type="button" data-value="{{ t | slugify }}">{{ t | escape }}</button>{% endfor %}</div>
+    <div class="blog-filter" data-key="year"><span class="blog-filter__name" data-en="Year" data-zh="年份">Year</span><button type="button" data-value="" data-en="All" data-zh="全部">All</button>{% for y in years %}<button type="button" data-value="{{ y }}">{{ y }}</button>{% endfor %}</div>
+    <div class="blog-filter" data-key="order"><span class="blog-filter__name" data-en="Order" data-zh="顺序">Order</span><button type="button" data-value="" data-en="Newest first" data-zh="最新在前">Newest first</button><button type="button" data-value="oldest" data-en="Oldest first" data-zh="最早在前">Oldest first</button></div>
+  </div>
+  <div class="blog-list" aria-live="polite">
   {% for post in site.posts %}
-    <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+    <article class="blog-entry" lang="{{ post.lang | default: 'en' }}" data-lang="{{ post.lang | default: 'en' }}" data-year="{{ post.date | date: '%Y' }}" data-date="{{ post.date | date: '%s' }}" data-topics="{% for t in post.tags %}{{ t | slugify }} {% endfor %}">
+      {% if post.image %}<a class="blog-entry__image" href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ post.image | relative_url }}" alt="" loading="lazy"></a>{% endif %}
+      <div class="blog-entry__text">
+        <time datetime="{{ post.date | date_to_xmlschema }}">{% if post.lang == 'zh' %}{{ post.date | date: '%Y 年 %-m 月 %-d 日' }}{% else %}{{ post.date | date: '%b %-d, %Y' }}{% endif %}</time>
+        <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
+        <p>{{ post.description | escape }}</p>
+        <p class="blog-tags">{% for t in post.tags %}<span>{{ t | escape }}</span>{% endfor %}</p>
+      </div>
+    </article>
   {% endfor %}
-</ul>
+  </div>
+  <p class="blog-none" hidden data-en="No posts match these filters." data-zh="没有符合条件的文章。">No posts match these filters.</p>
+</div>
+<script src="{{ '/assets/js/blog.js' | relative_url }}"></script>
