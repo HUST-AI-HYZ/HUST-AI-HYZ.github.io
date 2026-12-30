@@ -2,7 +2,6 @@
 layout: default
 ---
 <div class="research-blog" id="blog">
-  <a class="blog-feed" href="{{ '/feed.xml' | relative_url }}">RSS</a>
   <h1>{{ page.title | escape }}</h1>
   {% assign tags = "" | split: "" %}{% assign years = "" | split: "" %}
   {% for post in site.posts %}{% assign y = post.date | date: "%Y" %}{% assign years = years | push: y %}{% for t in post.tags %}{% assign tags = tags | push: t %}{% endfor %}{% endfor %}

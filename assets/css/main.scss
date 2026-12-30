@@ -44,6 +44,13 @@
     .blog-meta { margin: 0 0 .4em; time { font-size: inherit; } }
     .blog-video { display: block; width: 100%; max-height: 80vh; margin: 1.2em 0; background: #000; border-radius: 6px; }
 
+    h3 { margin: 1.4em 0 .35em; font-size: 1.08em; }
+    figure { display: block; margin: 1.6em 0; img { display: block; width: 100%; margin: 0; box-shadow: none; } figcaption { margin: .7em 0 0; font-family: inherit; font-size: .88em; line-height: 1.55; color: #5d6167; } }
+    .blog-keys { display: flex; flex-wrap: wrap; gap: .8em; margin: 1.6em 0; div { flex: 1 1 10em; padding: .9em 1.1em; border-radius: 8px; background: #fdf3ec; } b { display: block; font-size: 1.75rem; line-height: 1.2; color: #b8604c; } span { display: block; margin-top: .3em; font-size: .86rem; line-height: 1.5; color: #4a4e54; } }
+    thead th { background: #f3f4f5; }
+    &:lang(zh), .blog-entry:lang(zh) { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif; h1, h2, h3 { font-family: inherit; } em { font-style: normal; color: #5d6167; } }
+    &:lang(zh) { line-height: 1.85; table, th, td { font-family: inherit; } h2 { margin-top: 2em; } }
+
     .blog-filters { margin: 0 0 1.2em; padding: 0 0 1em; border-bottom: 1px solid #e3e6ea; }
     .blog-filter { display: flex; flex-wrap: wrap; align-items: center; gap: .4em; margin: .45em 0; }
     .blog-filter__name { width: 5.2em; font-size: .88rem; color: #5d6167; }

@@ -11,45 +11,71 @@ image: /images/blog/memory-at-work/cover.png
 permalink: /blog/memory-at-work/
 ---
 
-Agents such as Skydive can operate a computer live. To help you again tomorrow, they need to remember what was on the screen today. Can the memory systems that already exist do that?
+Agents such as Skydive can operate a computer live. To pick up tomorrow where you left off, they need to remember what was on the screen today. Can the memory systems that already exist do that?
 
-We built a benchmark to find out: **Memory at Work**. Five memory systems watch the same recorded mornings of desktop work, 8,701 screenshots in all. The next day, another agent has to answer questions and finish real tasks with what they kept. We check the files, mails and web pages it leaves behind, not what it says.
+We built a benchmark to find out: **Memory at Work**. We set up five workplaces, a museum, a school, a support desk, an animal clinic and a bookkeeper's desk, and recorded the screen while an agent worked there for a morning. Five memory systems see the same 8,701 screenshots and decide for themselves what to keep. The next day, another agent answers questions and finishes tasks with what they kept. What counts is what it leaves behind: files, mails and web records.
+
+<div class="blog-keys"><div><b>53%</b><span>of the decisions in long tasks are right with the best system</span></div><div><b>64%</b><span>of the wrong decisions: the information was already stored</span></div><div><b>1–8 s</b><span>for one search, depending on the system</span></div></div>
 
 ## One task
 
-![One task from the recording to the result](/images/blog/memory-at-work/example.svg)
+On Thursday, a test page says that a printer stops after the third receipt. Later, a colleague adds a note in a ticket: it was her cable, the printer is fine. On Friday the agent has to fill in whether customers may buy it.
 
-On Thursday, a test page says that a printer stops after the third receipt. Later, a colleague adds a note in a ticket: it was her cable, the printer is fine. On Friday the agent has to fill in whether customers may buy it. All five memories return the first report. Only three also return the correction, and only those three lead to the right answer.
+<figure><img src="/images/blog/memory-at-work/example.svg" alt="One task from the recording to the result"><figcaption>All five memories return the first report. Only three also return the correction, and only those three lead to the right answer.</figcaption></figure>
 
-## What we found
+## How the five systems do
+
+We kept only tasks that fail without a memory, so the scores say how much a memory helps on such tasks. MIRIX runs with [our improved search](https://github.com/HUST-AI-HYZ/memory-for-skydive/tree/main/benchmark/systems/mirix), the other four mostly with their default settings. The last column, text only, is a reference without any memory system: it reads the text off the screenshots and searches it.
 
 | | MemOS | Hindsight | MIRIX | EverOS | Mem0 | Text only |
 |---|---:|---:|---:|---:|---:|---:|
-| Questions (542) | 72% | 69% | 67% | 59% | 40% | 66% |
-| Short tasks (92) | 63% | 67% | 61% | 54% | 33% | 59% |
-| Long tasks (29) | 48% | 45% | 53% | 43% | 14% | 41% |
-| One search | 6.7 s | 8.4 s | 1.1 s | 0.8 s | 1.6 s | |
+| Questions (542) | **72%** | 69% | 67% | 59% | 40% | 66% |
+| Short tasks (92) | 63% | **67%** | 61% | 54% | 33% | 59% |
+| Long tasks (29) | 48% | 45% | **53%** | 43% | 14% | 41% |
+| One search | 6.7 s | 8.4 s | 1.1 s | **0.8 s** | 1.6 s | |
 
-For long tasks, the table counts how many of the 195 single decisions are right. The order of the systems also changes from one workplace to the next:
+Long tasks are scored by their 195 single decisions. The first three systems each have their strengths and are very close overall. The order also changes from one workplace to the next:
 
-![Scores in the five scenes](/images/blog/memory-at-work/scenes-results.svg)
+<figure><img src="/images/blog/memory-at-work/scenes-results.svg" alt="Scores in the five workplaces"><figcaption>Scores in the five workplaces, means of three memories written by each system.</figcaption></figure>
 
-**1. Memory helps, but it is not reliable yet.** We kept only tasks that fail without a memory. With one, the agent finishes up to two thirds of the short ones. In long tasks, which need several pieces of information at once, even the best system leads to only 53% of the right decisions.
+## What we found
 
-**2. The information is often there, it just does not come back.** We went through 561 wrong decisions. In 64% of them, what the agent needed was already stored, but the search returned none or only part of it.
+### Memory helps, but it is not reliable yet
 
-**3. A simple text search is hard to beat.** The last column only reads the text off the screenshots and searches it, with no memory system at all. It does better than two of the five systems and comes close to the other three. We ran it only once.
+With a memory, the agent finishes up to two thirds of the short tasks. Long tasks need several pieces of information at once and are much harder. Even the best system leads to only 53% of the right decisions.
 
-**4. Memories fall behind the screen.** On average, none of the five writes as fast as new screenshots arrive. What the agent saw five minutes ago can usually not be found yet.
+### The information is often there, it just does not come back
+
+We went through 561 wrong decisions. In 64% of them, what the agent needed was already stored, but the search returned none or only part of it.
+
+### A simple text search is hard to beat
+
+Searching the text on the screenshots does better than two of the five systems and comes close to the other three. We have run it only once so far, but it sets the bar: turning a screen into a memory has to be more useful than searching the original.
+
+### Memories fall behind the screen
+
+On average, none of the five writes as fast as new screenshots arrive. What the agent saw five minutes ago can usually not be found yet.
 
 ## If you build agents
 
-- Do not choose a memory by question accuracy alone. Try it on your own tasks and measure how long a search takes.
-- For a long task, do not search once with the whole request. Search for each decision, and give the results more room.
-- Skip screenshots when the screen has not changed. In our test this saved about 40% of the tokens, and question scores hardly moved.
+- **Choose with your own tasks.** Do not look at question scores alone, and measure how long a search takes.
+- **Split the search for long tasks.** Do not search once with the whole request. Search for each decision, and give the results more room.
+- **Skip screenshots when the screen has not changed.** In our test this saved about 40% of the tokens, and question scores hardly moved.
 
-## What this does not show
+## What is next
 
-The five workplaces are made up, last one morning each, and are played by an agent. MIRIX runs with [our improved search](https://github.com/HUST-AI-HYZ/memory-for-skydive/tree/main/benchmark/systems/mirix), and the other four mostly with their default settings. The first three systems are too close to rank.
+We built these five workplaces ourselves, and each lasts one morning. Next we want longer stretches of time, more kinds of environments and the screens of real people, and agents that search their memory while they work.
 
-The [code](https://github.com/HUST-AI-HYZ/memory-for-skydive/tree/main/benchmark) is open, so you can test your own memory. **The technical report, with all results and examples of every task, and the data are coming soon.**
+The [code](https://github.com/HUST-AI-HYZ/memory-for-skydive/tree/main/benchmark) is open, so you can test your own memory. The technical report and the data are coming soon.
+
+## Citation
+
+```bibtex
+@misc{hu2026mematwork,
+  title        = {Memory at Work: Benchmarking Memory Systems for Computer-Use Agents},
+  author       = {Hu, Yuanzhe and Wang, Yu},
+  year         = {2026},
+  howpublished = {\url{https://hust-ai-hyz.github.io/blog/memory-at-work/}},
+  note         = {Blog post}
+}
+```
