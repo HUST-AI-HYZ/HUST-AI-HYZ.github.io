@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 572" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="17" role="img" aria-label="Scores by scene"><rect width="1200" height="572" fill="#ffffff"/>
+<defs><pattern id="hmemos" width="20" height="20" patternUnits="userSpaceOnUse"><rect width="20" height="20" fill="#5b83a8"/><path d="M-4,-4 L24,24" stroke="#ffffff" stroke-width="1.5" stroke-opacity=".8" fill="none"/></pattern><pattern id="hhindsight" width="20" height="20" patternUnits="userSpaceOnUse"><rect width="20" height="20" fill="#e4bba6"/><path d="M-4,24 L24,-4" stroke="#ffffff" stroke-width="1.5" stroke-opacity=".8" fill="none"/></pattern><pattern id="hmirix" width="20" height="20" patternUnits="userSpaceOnUse"><rect width="20" height="20" fill="#da8373"/><path d="M-4,-4 L24,24 M-4,24 L24,-4" stroke="#ffffff" stroke-width="1.5" stroke-opacity=".8" fill="none"/></pattern><pattern id="heveros" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#6a9f9a"/><path d="M-1,11 L11,-1 M-1,1 L1,-1 M9,11 L11,9" stroke="#ffffff" stroke-width="1.5" stroke-opacity=".8" fill="none"/></pattern><pattern id="hmem0" width="20" height="20" patternUnits="userSpaceOnUse"><rect width="20" height="20" fill="#a59cbd"/><path d="" stroke="#ffffff" stroke-width="1.5" stroke-opacity=".8" fill="none"/></pattern></defs>
+<rect x="528" y="5" width="20" height="15" fill="url(#hmemos)"/><text x="554" y="19" fill="#22252a">MemOS</text>
+<rect x="664" y="5" width="20" height="15" fill="url(#hhindsight)"/><text x="690" y="19" fill="#22252a">Hindsight</text>
+<rect x="800" y="5" width="20" height="15" fill="url(#hmirix)"/><text x="826" y="19" fill="#22252a">MIRIX</text>
+<rect x="936" y="5" width="20" height="15" fill="url(#heveros)"/><text x="962" y="19" fill="#22252a">EverOS</text>
+<rect x="1072" y="5" width="20" height="15" fill="url(#hmem0)"/><text x="1098" y="19" fill="#22252a">Mem0</text>
+<text x="64" y="21" fill="#22252a" font-weight="600">Question accuracy (%)</text>
+<line x1="64" x2="1192" y1="162.0" y2="162.0" stroke="#c4bfb2"/><text x="55" y="167.0" text-anchor="end" font-size="15" fill="#8a8d92">0</text>
+<line x1="64" x2="1192" y1="103.0" y2="103.0" stroke="#e9e6de"/><text x="55" y="108.0" text-anchor="end" font-size="15" fill="#8a8d92">50</text>
+<line x1="64" x2="1192" y1="44.0" y2="44.0" stroke="#e9e6de"/><text x="55" y="49.0" text-anchor="end" font-size="15" fill="#8a8d92">100</text>
+<rect x="83.8" y="73.5" width="34" height="88.5" fill="url(#hmemos)"/><text x="100.8" y="68.5" text-anchor="middle" font-size="15" fill="#5d6167">75</text>
+<rect x="121.8" y="77.0" width="34" height="85.0" fill="url(#hhindsight)"/><text x="138.8" y="72.0" text-anchor="middle" font-size="15" fill="#5d6167">72</text>
+<rect x="159.8" y="77.0" width="34" height="85.0" fill="url(#hmirix)"/><text x="176.8" y="72.0" text-anchor="middle" font-size="15" fill="#5d6167">72</text>
+<rect x="197.8" y="91.2" width="34" height="70.8" fill="url(#heveros)"/><text x="214.8" y="86.2" text-anchor="middle" font-size="15" fill="#5d6167">60</text>
+<rect x="235.8" y="104.2" width="34" height="57.8" fill="url(#hmem0)"/><text x="252.8" y="99.2" text-anchor="middle" font-size="15" fill="#5d6167">49</text>
+<text x="176.8" y="183" text-anchor="middle" fill="#22252a">Museum</text>
+<rect x="309.4" y="64.1" width="34" height="97.9" fill="url(#hmemos)"/><text x="326.4" y="59.1" text-anchor="middle" font-size="15" fill="#5d6167">83</text>
+<rect x="347.4" y="66.4" width="34" height="95.6" fill="url(#hhindsight)"/><text x="364.4" y="61.4" text-anchor="middle" font-size="15" fill="#5d6167">81</text>
+<rect x="385.4" y="70.0" width="34" height="92.0" fill="url(#hmirix)"/><text x="402.4" y="65.0" text-anchor="middle" font-size="15" fill="#5d6167">78</text>
+<rect x="423.4" y="80.6" width="34" height="81.4" fill="url(#heveros)"/><text x="440.4" y="75.6" text-anchor="middle" font-size="15" fill="#5d6167">69</text>
+<rect x="461.4" y="98.3" width="34" height="63.7" fill="url(#hmem0)"/><text x="478.4" y="93.3" text-anchor="middle" font-size="15" fill="#5d6167">54</text>
+<text x="402.4" y="183" text-anchor="middle" fill="#22252a">School</text>
+<rect x="535.0" y="88.8" width="34" height="73.2" fill="url(#hmemos)"/><text x="552.0" y="83.8" text-anchor="middle" font-size="15" fill="#5d6167">62</text>
+<rect x="573.0" y="94.7" width="34" height="67.3" fill="url(#hhindsight)"/><text x="590.0" y="89.7" text-anchor="middle" font-size="15" fill="#5d6167">57</text>
+<rect x="611.0" y="92.4" width="34" height="69.6" fill="url(#hmirix)"/><text x="628.0" y="87.4" text-anchor="middle" font-size="15" fill="#5d6167">59</text>
+<rect x="649.0" y="97.1" width="34" height="64.9" fill="url(#heveros)"/><text x="666.0" y="92.1" text-anchor="middle" font-size="15" fill="#5d6167">55</text>
+<rect x="687.0" y="121.9" width="34" height="40.1" fill="url(#hmem0)"/><text x="704.0" y="116.9" text-anchor="middle" font-size="15" fill="#5d6167">34</text>
+<text x="628.0" y="183" text-anchor="middle" fill="#22252a">Support</text>
+<rect x="760.6" y="94.7" width="34" height="67.3" fill="url(#hmemos)"/><text x="777.6" y="89.7" text-anchor="middle" font-size="15" fill="#5d6167">57</text>
+<rect x="798.6" y="98.3" width="34" height="63.7" fill="url(#hhindsight)"/><text x="815.6" y="93.3" text-anchor="middle" font-size="15" fill="#5d6167">54</text>
+<rect x="836.6" y="104.2" width="34" height="57.8" fill="url(#hmirix)"/><text x="853.6" y="99.2" text-anchor="middle" font-size="15" fill="#5d6167">49</text>
+<rect x="874.6" y="111.3" width="34" height="50.7" fill="url(#heveros)"/><text x="891.6" y="106.3" text-anchor="middle" font-size="15" fill="#5d6167">43</text>
+<rect x="912.6" y="133.7" width="34" height="28.3" fill="url(#hmem0)"/><text x="929.6" y="128.7" text-anchor="middle" font-size="15" fill="#5d6167">24</text>
+<text x="853.6" y="183" text-anchor="middle" fill="#22252a">Clinic</text>
+<rect x="986.2" y="68.8" width="34" height="93.2" fill="url(#hmemos)"/><text x="1003.2" y="63.8" text-anchor="middle" font-size="15" fill="#5d6167">79</text>
+<rect x="1024.2" y="71.1" width="34" height="90.9" fill="url(#hhindsight)"/><text x="1041.2" y="66.1" text-anchor="middle" font-size="15" fill="#5d6167">77</text>
+<rect x="1062.2" y="77.0" width="34" height="85.0" fill="url(#hmirix)"/><text x="1079.2" y="72.0" text-anchor="middle" font-size="15" fill="#5d6167">72</text>
+<rect x="1100.2" y="86.5" width="34" height="75.5" fill="url(#heveros)"/><text x="1117.2" y="81.5" text-anchor="middle" font-size="15" fill="#5d6167">64</text>
+<rect x="1138.2" y="121.9" width="34" height="40.1" fill="url(#hmem0)"/><text x="1155.2" y="116.9" text-anchor="middle" font-size="15" fill="#5d6167">34</text>
+<text x="1079.2" y="183" text-anchor="middle" fill="#22252a">Books</text>
+<text x="64" y="211" fill="#22252a" font-weight="600">Short task success (%)</text>
+<line x1="64" x2="1192" y1="352.0" y2="352.0" stroke="#c4bfb2"/><text x="55" y="357.0" text-anchor="end" font-size="15" fill="#8a8d92">0</text>
+<line x1="64" x2="1192" y1="293.0" y2="293.0" stroke="#e9e6de"/><text x="55" y="298.0" text-anchor="end" font-size="15" fill="#8a8d92">50</text>
+<line x1="64" x2="1192" y1="234.0" y2="234.0" stroke="#e9e6de"/><text x="55" y="239.0" text-anchor="end" font-size="15" fill="#8a8d92">100</text>
+<rect x="83.8" y="307.2" width="34" height="44.8" fill="url(#hmemos)"/><text x="100.8" y="302.2" text-anchor="middle" font-size="15" fill="#5d6167">38</text>
+<rect x="121.8" y="281.2" width="34" height="70.8" fill="url(#hhindsight)"/><text x="138.8" y="276.2" text-anchor="middle" font-size="15" fill="#5d6167">60</text>
+<rect x="159.8" y="314.2" width="34" height="37.8" fill="url(#hmirix)"/><text x="176.8" y="309.2" text-anchor="middle" font-size="15" fill="#5d6167">32</text>
+<rect x="197.8" y="322.5" width="34" height="29.5" fill="url(#heveros)"/><text x="214.8" y="317.5" text-anchor="middle" font-size="15" fill="#5d6167">25</text>
+<rect x="235.8" y="323.7" width="34" height="28.3" fill="url(#hmem0)"/><text x="252.8" y="318.7" text-anchor="middle" font-size="15" fill="#5d6167">24</text>
+<text x="176.8" y="373" text-anchor="middle" fill="#22252a">Museum</text>
+<rect x="309.4" y="254.1" width="34" height="97.9" fill="url(#hmemos)"/><text x="326.4" y="249.1" text-anchor="middle" font-size="15" fill="#5d6167">83</text>
+<rect x="347.4" y="277.7" width="34" height="74.3" fill="url(#hhindsight)"/><text x="364.4" y="272.7" text-anchor="middle" font-size="15" fill="#5d6167">63</text>
+<rect x="385.4" y="269.4" width="34" height="82.6" fill="url(#hmirix)"/><text x="402.4" y="264.4" text-anchor="middle" font-size="15" fill="#5d6167">70</text>
+<rect x="423.4" y="275.3" width="34" height="76.7" fill="url(#heveros)"/><text x="440.4" y="270.3" text-anchor="middle" font-size="15" fill="#5d6167">65</text>
+<rect x="461.4" y="301.3" width="34" height="50.7" fill="url(#hmem0)"/><text x="478.4" y="296.3" text-anchor="middle" font-size="15" fill="#5d6167">43</text>
+<text x="402.4" y="373" text-anchor="middle" fill="#22252a">School</text>
+<rect x="535.0" y="277.7" width="34" height="74.3" fill="url(#hmemos)"/><text x="552.0" y="272.7" text-anchor="middle" font-size="15" fill="#5d6167">63</text>
+<rect x="573.0" y="263.5" width="34" height="88.5" fill="url(#hhindsight)"/><text x="590.0" y="258.5" text-anchor="middle" font-size="15" fill="#5d6167">75</text>
+<rect x="611.0" y="265.9" width="34" height="86.1" fill="url(#hmirix)"/><text x="628.0" y="260.9" text-anchor="middle" font-size="15" fill="#5d6167">73</text>
+<rect x="649.0" y="263.5" width="34" height="88.5" fill="url(#heveros)"/><text x="666.0" y="258.5" text-anchor="middle" font-size="15" fill="#5d6167">75</text>
+<rect x="687.0" y="308.3" width="34" height="43.7" fill="url(#hmem0)"/><text x="704.0" y="303.3" text-anchor="middle" font-size="15" fill="#5d6167">37</text>
+<text x="628.0" y="373" text-anchor="middle" fill="#22252a">Support</text>
+<rect x="760.6" y="267.0" width="34" height="85.0" fill="url(#hmemos)"/><text x="777.6" y="262.0" text-anchor="middle" font-size="15" fill="#5d6167">72</text>
+<rect x="798.6" y="267.0" width="34" height="85.0" fill="url(#hhindsight)"/><text x="815.6" y="262.0" text-anchor="middle" font-size="15" fill="#5d6167">72</text>
+<rect x="836.6" y="276.5" width="34" height="75.5" fill="url(#hmirix)"/><text x="853.6" y="271.5" text-anchor="middle" font-size="15" fill="#5d6167">64</text>
+<rect x="874.6" y="313.1" width="34" height="38.9" fill="url(#heveros)"/><text x="891.6" y="308.1" text-anchor="middle" font-size="15" fill="#5d6167">33</text>
+<rect x="912.6" y="322.5" width="34" height="29.5" fill="url(#hmem0)"/><text x="929.6" y="317.5" text-anchor="middle" font-size="15" fill="#5d6167">25</text>
+<text x="853.6" y="373" text-anchor="middle" fill="#22252a">Clinic</text>
+<rect x="986.2" y="270.6" width="34" height="81.4" fill="url(#hmemos)"/><text x="1003.2" y="265.6" text-anchor="middle" font-size="15" fill="#5d6167">69</text>
+<rect x="1024.2" y="272.9" width="34" height="79.1" fill="url(#hhindsight)"/><text x="1041.2" y="267.9" text-anchor="middle" font-size="15" fill="#5d6167">67</text>
+<rect x="1062.2" y="262.3" width="34" height="89.7" fill="url(#hmirix)"/><text x="1079.2" y="257.3" text-anchor="middle" font-size="15" fill="#5d6167">76</text>
+<rect x="1100.2" y="268.2" width="34" height="83.8" fill="url(#heveros)"/><text x="1117.2" y="263.2" text-anchor="middle" font-size="15" fill="#5d6167">71</text>
+<rect x="1138.2" y="313.1" width="34" height="38.9" fill="url(#hmem0)"/><text x="1155.2" y="308.1" text-anchor="middle" font-size="15" fill="#5d6167">33</text>
+<text x="1079.2" y="373" text-anchor="middle" fill="#22252a">Books</text>
+<text x="64" y="401" fill="#22252a" font-weight="600">Long task decisions (%)</text>
+<line x1="64" x2="1192" y1="542.0" y2="542.0" stroke="#c4bfb2"/><text x="55" y="547.0" text-anchor="end" font-size="15" fill="#8a8d92">0</text>
+<line x1="64" x2="1192" y1="483.0" y2="483.0" stroke="#e9e6de"/><text x="55" y="488.0" text-anchor="end" font-size="15" fill="#8a8d92">50</text>
+<line x1="64" x2="1192" y1="424.0" y2="424.0" stroke="#e9e6de"/><text x="55" y="429.0" text-anchor="end" font-size="15" fill="#8a8d92">100</text>
+<rect x="83.8" y="480.6" width="34" height="61.4" fill="url(#hmemos)"/><text x="100.8" y="475.6" text-anchor="middle" font-size="15" fill="#5d6167">52</text>
+<rect x="121.8" y="504.2" width="34" height="37.8" fill="url(#hhindsight)"/><text x="138.8" y="499.2" text-anchor="middle" font-size="15" fill="#5d6167">32</text>
+<rect x="159.8" y="473.6" width="34" height="68.4" fill="url(#hmirix)"/><text x="176.8" y="468.6" text-anchor="middle" font-size="15" fill="#5d6167">58</text>
+<rect x="197.8" y="480.6" width="34" height="61.4" fill="url(#heveros)"/><text x="214.8" y="475.6" text-anchor="middle" font-size="15" fill="#5d6167">52</text>
+<rect x="235.8" y="530.2" width="34" height="11.8" fill="url(#hmem0)"/><text x="252.8" y="525.2" text-anchor="middle" font-size="15" fill="#5d6167">10</text>
+<text x="176.8" y="563" text-anchor="middle" fill="#22252a">Museum</text>
+<rect x="309.4" y="468.8" width="34" height="73.2" fill="url(#hmemos)"/><text x="326.4" y="463.8" text-anchor="middle" font-size="15" fill="#5d6167">62</text>
+<rect x="347.4" y="442.9" width="34" height="99.1" fill="url(#hhindsight)"/><text x="364.4" y="437.9" text-anchor="middle" font-size="15" fill="#5d6167">84</text>
+<rect x="385.4" y="461.8" width="34" height="80.2" fill="url(#hmirix)"/><text x="402.4" y="456.8" text-anchor="middle" font-size="15" fill="#5d6167">68</text>
+<rect x="423.4" y="477.1" width="34" height="64.9" fill="url(#heveros)"/><text x="440.4" y="472.1" text-anchor="middle" font-size="15" fill="#5d6167">55</text>
+<rect x="461.4" y="512.5" width="34" height="29.5" fill="url(#hmem0)"/><text x="478.4" y="507.5" text-anchor="middle" font-size="15" fill="#5d6167">25</text>
+<text x="402.4" y="563" text-anchor="middle" fill="#22252a">School</text>
+<rect x="535.0" y="503.1" width="34" height="38.9" fill="url(#hmemos)"/><text x="552.0" y="498.1" text-anchor="middle" font-size="15" fill="#5d6167">33</text>
+<rect x="573.0" y="510.1" width="34" height="31.9" fill="url(#hhindsight)"/><text x="590.0" y="505.1" text-anchor="middle" font-size="15" fill="#5d6167">27</text>
+<rect x="611.0" y="485.4" width="34" height="56.6" fill="url(#hmirix)"/><text x="628.0" y="480.4" text-anchor="middle" font-size="15" fill="#5d6167">48</text>
+<rect x="649.0" y="498.3" width="34" height="43.7" fill="url(#heveros)"/><text x="666.0" y="493.3" text-anchor="middle" font-size="15" fill="#5d6167">37</text>
+<rect x="687.0" y="524.3" width="34" height="17.7" fill="url(#hmem0)"/><text x="704.0" y="519.3" text-anchor="middle" font-size="15" fill="#5d6167">15</text>
+<text x="628.0" y="563" text-anchor="middle" fill="#22252a">Support</text>
+<rect x="760.6" y="500.7" width="34" height="41.3" fill="url(#hmemos)"/><text x="777.6" y="495.7" text-anchor="middle" font-size="15" fill="#5d6167">35</text>
+<rect x="798.6" y="497.2" width="34" height="44.8" fill="url(#hhindsight)"/><text x="815.6" y="492.2" text-anchor="middle" font-size="15" fill="#5d6167">38</text>
+<rect x="836.6" y="501.9" width="34" height="40.1" fill="url(#hmirix)"/><text x="853.6" y="496.9" text-anchor="middle" font-size="15" fill="#5d6167">34</text>
+<rect x="874.6" y="504.2" width="34" height="37.8" fill="url(#heveros)"/><text x="891.6" y="499.2" text-anchor="middle" font-size="15" fill="#5d6167">32</text>
+<rect x="912.6" y="530.2" width="34" height="11.8" fill="url(#hmem0)"/><text x="929.6" y="525.2" text-anchor="middle" font-size="15" fill="#5d6167">10</text>
+<text x="853.6" y="563" text-anchor="middle" fill="#22252a">Clinic</text>
+<rect x="986.2" y="473.6" width="34" height="68.4" fill="url(#hmemos)"/><text x="1003.2" y="468.6" text-anchor="middle" font-size="15" fill="#5d6167">58</text>
+<rect x="1024.2" y="487.7" width="34" height="54.3" fill="url(#hhindsight)"/><text x="1041.2" y="482.7" text-anchor="middle" font-size="15" fill="#5d6167">46</text>
+<rect x="1062.2" y="477.1" width="34" height="64.9" fill="url(#hmirix)"/><text x="1079.2" y="472.1" text-anchor="middle" font-size="15" fill="#5d6167">55</text>
+<rect x="1100.2" y="493.6" width="34" height="48.4" fill="url(#heveros)"/><text x="1117.2" y="488.6" text-anchor="middle" font-size="15" fill="#5d6167">41</text>
+<rect x="1138.2" y="527.8" width="34" height="14.2" fill="url(#hmem0)"/><text x="1155.2" y="522.8" text-anchor="middle" font-size="15" fill="#5d6167">12</text>
+<text x="1079.2" y="563" text-anchor="middle" fill="#22252a">Books</text></svg>
