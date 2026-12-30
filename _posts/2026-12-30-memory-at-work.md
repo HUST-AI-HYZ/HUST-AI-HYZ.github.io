@@ -27,9 +27,9 @@ On Thursday, a test page says that a printer stops after the third receipt. Late
 
 ## How the five systems do
 
-We kept only tasks that fail without a memory, so the scores say how much a memory helps on such tasks. MIRIX runs with [our improved search](https://github.com/HUST-AI-HYZ/memory-for-skydive/tree/main/benchmark/systems/mirix), the other four mostly with their default settings. The last column, text only, is a reference without any memory system: it reads the text off the screenshots and searches it.
+We kept only tasks that fail without a memory, so the scores say how much a memory helps on such tasks. MIRIX 2.0 runs with [our improved search](https://github.com/HUST-AI-HYZ/memory-for-skydive/tree/main/benchmark/systems/mirix), the other four mostly with their default settings. The last column, text only, is a reference without any memory system: it reads the text off the screenshots and searches it.
 
-| | MemOS | Hindsight | MIRIX | EverOS | Mem0 | Text only |
+| | MemOS | Hindsight | MIRIX 2.0 | EverOS | Mem0 | Text only |
 |---|---:|---:|---:|---:|---:|---:|
 | Questions (542) | **72%** | 69% | 67% | 59% | 40% | 66% |
 | Short tasks (92) | 63% | **67%** | 61% | 54% | 33% | 59% |

@@ -27,9 +27,9 @@ Skydive 这类 agent 已经能实时操作电脑。可要让它明天接着帮�
 
 ## 五家的成绩
 
-我们只留下没有记忆就做不成的任务，所以下面的分数，说的是记忆在这类任务上能帮多少。MIRIX 用的是[我们改进过检索的版本](https://github.com/HUST-AI-HYZ/memory-for-skydive/tree/main/benchmark/systems/mirix)，另外四家基本用默认设置。最后一列“文字搜索”不用任何记忆系统，只识别截图里的文字再搜，作为参照。
+我们只留下没有记忆就做不成的任务，所以下面的分数，说的是记忆在这类任务上能帮多少。MIRIX 2.0 的检索[由我们改进过](https://github.com/HUST-AI-HYZ/memory-for-skydive/tree/main/benchmark/systems/mirix)，另外四家基本用默认设置。最后一列“文字搜索”不用任何记忆系统，只识别截图里的文字再搜，作为参照。
 
-| | MemOS | Hindsight | MIRIX | EverOS | Mem0 | 文字搜索 |
+| | MemOS | Hindsight | MIRIX 2.0 | EverOS | Mem0 | 文字搜索 |
 |---|---:|---:|---:|---:|---:|---:|
 | 问答（542 题） | **72%** | 69% | 67% | 59% | 40% | 66% |
 | 短任务（92 件） | 63% | **67%** | 61% | 54% | 33% | 59% |
