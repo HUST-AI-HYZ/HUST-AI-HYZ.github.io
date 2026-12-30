@@ -1,0 +1,9 @@
+# Shown in the blog list without a link. Remove an entry when its post is out.
+- date: 2026-12-30
+  tags: [Agent Memory, Skydive, Benchmark]
+  en:
+    title: "Memory at Work: does memory help agents that use a computer?"
+    text: "A benchmark that follows memory from what was on the screen to the work of the next day. The technical report is coming soon."
+  zh:
+    title: "Memory at Work：操作电脑的 agent，记忆真的派得上用场吗？"
+    text: "一个从屏幕上看到的内容，一直考到第二天做成事的记忆评测。技术报告即将发布。"

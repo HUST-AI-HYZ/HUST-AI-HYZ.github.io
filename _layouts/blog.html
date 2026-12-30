@@ -6,6 +6,7 @@ layout: default
   <h1>{{ page.title | escape }}</h1>
   {% assign tags = "" | split: "" %}{% assign years = "" | split: "" %}
   {% for post in site.posts %}{% assign y = post.date | date: "%Y" %}{% assign years = years | push: y %}{% for t in post.tags %}{% assign tags = tags | push: t %}{% endfor %}{% endfor %}
+  {% for c in site.data.coming_soon %}{% assign y = c.date | date: "%Y" %}{% assign years = years | push: y %}{% for t in c.tags %}{% assign tags = tags | push: t %}{% endfor %}{% endfor %}
   {% assign tags = tags | uniq | sort_natural %}{% assign years = years | uniq %}
   <div class="blog-filters" hidden>
     <div class="blog-filter" data-key="lang"><span class="blog-filter__name" data-en="Language" data-zh="语言">Language</span><button type="button" data-value="en">English</button><button type="button" data-value="zh">中文</button></div>
@@ -25,6 +26,16 @@ layout: default
       </div>
     </article>
   {% endfor %}
+  {% assign langs = "en,zh" | split: "," %}{% for c in site.data.coming_soon %}{% for l in langs %}{% assign own = c[l] %}
+    <article class="blog-entry blog-entry--soon" lang="{{ l }}" data-lang="{{ l }}" data-year="{{ c.date | date: '%Y' }}" data-date="{{ c.date | date: '%s' | plus: 1 }}" data-topics="{% for t in c.tags %}{{ t | slugify }} {% endfor %}">
+      <div class="blog-entry__text">
+        <span class="blog-soon">{% if l == 'zh' %}即将发布{% else %}Coming soon{% endif %}</span>
+        <h2>{{ own.title | escape }}</h2>
+        <p>{{ own.text | escape }}</p>
+        <p class="blog-tags">{% for t in c.tags %}<span>{{ t | escape }}</span>{% endfor %}</p>
+      </div>
+    </article>
+  {% endfor %}{% endfor %}
   </div>
   <p class="blog-none" hidden data-en="No posts match these filters." data-zh="没有符合条件的文章。">No posts match these filters.</p>
 </div>
