@@ -7,7 +7,8 @@ date: 2026-12-30 05:00:00 +0000
 ref: memory-at-work
 tags: [Agent Memory, Skydive, Benchmark]
 authors: "Yuanzhe Hu（Georgia Tech），Yu Wang（UCSD）"
-image: /images/blog/memory-at-work/cover-zh.png
+image: /images/blog/memory-at-work/film-cover.jpg
+video: /videos/memory-at-work.mp4
 permalink: /blog/memory-at-work/zh/
 ---
 
@@ -46,6 +47,12 @@ Skydive 这类 agent 已经能实时操作电脑。可要让它明天接着帮�
 
 有了记忆，agent 最多能完成三分之二的短任务。长任务一次要用到好几条信息，难得多，最好的系统也只让它做对 53% 的决定。
 
+### 难的是把整件事做完
+
+一件长任务，每个决定都对才算做完。拿到正确笔记时，agent 能做完 94% 的长任务。用五家里最好的记忆，如果只在开工前查一次，只能做完 13%。
+
+我们又做了一组新实验：干活途中也可以再查记忆，并且明白告诉 agent 可以查。这时最好的能做完 32%，每件任务的花费也没有增加。五家平均从 9% 提高到 22%。
+
 ### 东西往往记下来了，只是没找出来
 
 我们逐个看了 561 个做错的决定。其中 64%，需要的内容已经存着，却没有搜出来，或只搜出一部分。
@@ -61,12 +68,12 @@ Skydive 这类 agent 已经能实时操作电脑。可要让它明天接着帮�
 ## 如果你在做 agent
 
 - **用自己的任务来选。**不要只看问答分数，也要量一量查一次记忆要多久。
-- **长任务分开搜。**不要拿整段请求只搜一次。按每个要做的决定分别去搜，并多留一些篇幅。
+- **让 agent 边干边查。**不要只在开头搜一次，还要告诉 agent，干活途中可以再查。
 - **画面没变就少送截图。**我们试下来，token 省了四成左右，问答成绩几乎没变。
 
 ## 接下来
 
-现在的五个场景都是我们搭的，每个只有一个上午。下一步，我们想加入更长的时间、更多样的环境和真人的屏幕，也会测 agent 一边干活一边查记忆的情况。
+现在的五个场景都是我们搭的，每个只有一个上午。下一步，我们想加入更长的时间、更多样的环境和真人的屏幕。
 
 [代码](https://github.com/HUST-AI-HYZ/memory-for-skydive/tree/main/benchmark)和[数据](https://huggingface.co/datasets/ai-hyz/mematwork)都已经公开，数据里有五段完整的录屏视频、各家写下的记忆和全部判分，欢迎拿自己的记忆系统来测。技术报告即将发布。
 
