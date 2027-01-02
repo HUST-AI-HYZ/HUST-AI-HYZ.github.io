@@ -14,15 +14,23 @@ permalink: /blog/memory-at-work/zh/
 
 [代码](https://github.com/HUST-AI-HYZ/memory-for-skydive/tree/main/benchmark) · [数据和视频](https://huggingface.co/datasets/ai-hyz/mematwork) · [技术报告](/pdf/memory-at-work-zh.pdf)
 
-Skydive 这类 agent 已经能实时操作电脑。可要让它明天接着帮你，它得记得今天屏幕上出现过什么。现有的记忆系统，做得到吗？
+Skydive 这类操作电脑的 agent（computer-use agent）已经能实时操作桌面。可要让它明天接着帮你，它得记得今天屏幕上出现过什么。现有的记忆系统，做得到吗？
 
 为了回答这个问题，我们做了一个评测：**Memory at Work**。我们搭了五个工作场景：博物馆、学校、客服、宠物医院和记账，在每个场景里录下一个 agent 工作一上午的屏幕。五个记忆系统看同样的 8,701 张截图，自己决定记什么。第二天，另一个 agent 靠它们记下的东西回答问题、完成任务。做没做成，看的是它最后留下的文件、邮件和网页记录。
 
-## 先看一件任务
+## 先看一件任务：写一封交接邮件
 
-记忆系统看着一家小软件公司的客服电脑，第二天由 agent 接手那里的工作。星期四，测试页上写着：某款收据打印机打到第三张就停。一个多小时后，同事在工单里更正：是她的线坏了，打印机没问题。星期五，agent 要在表里填上，客户能不能买这款打印机。
+有家小公司做营地预订软件。星期五，同事 Wim 要接手晚上的值班电话，写信给客服：请给我六行字，六个客户各一行，他们打来时我好知道怎么答。这封信由一个操作电脑的 agent 来回。它没见过星期四发生的事，只能靠记忆。
 
-<figure><img src="/images/blog/memory-at-work/example-zh.svg" alt="一件任务，从录屏到结果"><figcaption>五家都找出了最初的说法，只有三家同时找出了更正，也只有这三家让 agent 填对了。</figcaption></figure>
+Wim 要的内容，星期四的屏幕上都出现过，散在近两个小时的工单、邮件和图片里，有些后来还变了。拿其中一行来说：备份故障到底修好了没有？
+
+<figure><img src="/images/blog/memory-at-work/handover-1-zh.png" alt="备份故障在一上午里的四种说法：修好了、又坏了、修好了、还没修好"><figcaption>只记住前三条里的任何一条，都可能答错。四条都在，还分得清先后，才能写对。</figcaption></figure>
+
+整封邮件有七处内容要写对，全对才算完成：
+
+<figure><img src="/images/blog/memory-at-work/handover-2-zh.png" alt="交接邮件要写对的七处内容"><figcaption>每一处都来自星期四的屏幕。</figcaption></figure>
+
+五个记忆系统各试三遍，15 次里有 7 次没能写全。
 
 ## 五家的成绩
 
@@ -76,6 +84,8 @@ Skydive 这类 agent 已经能实时操作电脑。可要让它明天接着帮�
 给 agent 一份正确的笔记，它能做完 94% 的长任务；换成现在最好的记忆，是 32%。活它会干，差的是记忆。
 
 [代码](https://github.com/HUST-AI-HYZ/memory-for-skydive/tree/main/benchmark)和[数据](https://huggingface.co/datasets/ai-hyz/mematwork)都已经公开，里面有五段完整的录屏视频、各家写下的记忆和全部判分。欢迎接上你自己的记忆系统，看看能做完多少。
+
+题目怎么来的、怎么判分、各家的设置和完整结果，都在[技术报告](/pdf/memory-at-work-zh.pdf)里。
 
 ## 引用
 

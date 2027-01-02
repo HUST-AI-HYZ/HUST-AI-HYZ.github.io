@@ -14,15 +14,23 @@ permalink: /blog/memory-at-work/
 
 [Code](https://github.com/HUST-AI-HYZ/memory-for-skydive/tree/main/benchmark) · [Data and videos](https://huggingface.co/datasets/ai-hyz/mematwork) · [Technical report](/pdf/memory-at-work.pdf)
 
-Agents such as Skydive can operate a computer live. To pick up tomorrow where you left off, they need to remember what was on the screen today. Can the memory systems that already exist do that?
+Computer-use agents such as Skydive can operate a desktop live. To pick up tomorrow where you left off, they need to remember what was on the screen today. Can the memory systems that already exist do that?
 
 We built a benchmark to find out: **Memory at Work**. We set up five workplaces, a museum, a school, a support desk, an animal clinic and a bookkeeper's desk, and recorded the screen while an agent worked there for a morning. Five memory systems see the same 8,701 screenshots and decide for themselves what to keep. The next day, another agent answers questions and finishes tasks with what they kept. What counts is what it leaves behind: files, mails and web records.
 
-## One task
+## One task: a handover mail
 
-The memory systems watch the support desk computer of a small software company, and the next day an agent takes over the work there. On Thursday, a test page says that a receipt printer stops after the third receipt. Over an hour later, a colleague corrects this in a ticket: it was her cable, the printer is fine. On Friday the agent has to fill in whether customers may buy it.
+A small company makes booking software for campsites. On Friday, Wim takes over the evening phone. He asks the support desk for six short lines, one for each customer who may call back, so that he knows what to tell them. A computer-use agent has to answer him. It did not see what happened on Thursday. It has only the memory.
 
-<figure><img src="/images/blog/memory-at-work/example.svg" alt="One task from the recording to the result"><figcaption>All five memories return the first report. Only three also return the correction, and only those three lead to the right answer.</figcaption></figure>
+Everything Wim needs was on Thursday's screen, spread over almost two hours of tickets, mails and pictures, and some of it changed on the way. Take one of the lines: is the backup fault fixed?
+
+<figure><img src="/images/blog/memory-at-work/handover-1.png" alt="Four statements about the backup fault in one morning: fixed, broken again, fixed, still open"><figcaption>Any one of the first three alone can lead to a wrong answer. The agent needs all four, in the right order.</figcaption></figure>
+
+The mail needs seven details, and it counts only if all of them are right:
+
+<figure><img src="/images/blog/memory-at-work/handover-2.png" alt="The seven details that the handover mail needs"><figcaption>Each of them was on Thursday's screen.</figcaption></figure>
+
+With five memory systems and three runs each, 7 of 15 mails were not complete.
 
 ## How the five systems do
 
@@ -76,6 +84,8 @@ The gap comes mainly from writing. Reading the text off a screenshot takes about
 Give the agent the right notes, and it finishes 94% of the long tasks. Give it the best memory we tested, and it finishes 32%. The agent can do the work. What it lacks is the memory.
 
 The [code](https://github.com/HUST-AI-HYZ/memory-for-skydive/tree/main/benchmark) and the [data](https://huggingface.co/datasets/ai-hyz/mematwork) are open, with videos of the five recordings, the memories of each system and all verdicts. Plug in your own memory system and see how much it gets done.
+
+For how the tasks were made and judged, the settings of each system and all results, see the [technical report](/pdf/memory-at-work.pdf).
 
 ## Citation
 
